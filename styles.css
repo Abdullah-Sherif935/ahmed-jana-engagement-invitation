@@ -134,9 +134,9 @@ body {
 
 .cover-title {
   font-family: var(--font-ruqaa);
-  font-size: clamp(2.1rem, 8.5vw, 2.75rem);
+  font-size: clamp(1.55rem, 6.2vw, 2.15rem);
   font-weight: 700;
-  line-height: 1.25;
+  line-height: 1.45;
   background: linear-gradient(110deg, #d5af5a 18%, #f9e8b2 45%, #fff7dc 50%, #f3da96 55%, #d5af5a 82%);
   background-size: 240% 100%;
   -webkit-background-clip: text;
@@ -395,9 +395,9 @@ body {
 
 .main-heading {
   font-family: var(--font-ruqaa);
-  font-size: clamp(2.1rem, 8.6vw, 2.75rem);
+  font-size: clamp(1.55rem, 6.3vw, 2.15rem);
   font-weight: 700;
-  line-height: 1.25;
+  line-height: 1.45;
   background: linear-gradient(
     110deg,
     #d5af5a 18%,

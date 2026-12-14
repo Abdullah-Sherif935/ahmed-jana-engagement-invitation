@@ -402,7 +402,7 @@
       if (isTouchMobile && typeof navigator.share === 'function') {
         try {
           await navigator.share({
-            title: 'دعوة خطوبة — أحمد وجنى',
+            title: 'التقدم لعِرس بإذن الله — أحمد وجنى',
             text: SHARE_TEXT,
             url,
           });
